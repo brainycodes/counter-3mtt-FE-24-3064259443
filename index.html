@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Counter App | Modern UI</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Animated Background -->
+    <div class="bg-animation">
+        <div class="bg-orb bg-orb-1"></div>
+        <div class="bg-orb bg-orb-2"></div>
+        <div class="bg-orb bg-orb-3"></div>
+        <div class="bg-grid"></div>
+    </div>
+
+    <!-- Main Container -->
+    <div class="container">
+        <!-- Header -->
+        <div class="header">
+            <h1 class="title">
+                <span class="gradient-text">Counter</span>
+            </h1>
+            <p class="subtitle">Interactive Number Tracker - FE/24/3064259443</p>
+        </div>
+
+        <!-- Counter Card -->
+        <div class="counter-card">
+            <div class="card-glow"></div>
+            <div class="counter-value-wrapper">
+                <span class="counter-label">Current Value</span>
+                <div class="counter-display">
+                    <span id="display" class="counter-number">0</span>
+                </div>
+            </div>
+            
+            <!-- Progress Bar -->
+            <div class="progress-bar">
+                <div class="progress-fill" id="progressFill"></div>
+            </div>
+            
+            <!-- Stats -->
+            <div class="stats-row">
+                <div class="stat">
+                    <span class="stat-value" id="totalClicks">0</span>
+                    <span class="stat-label">Total Clicks</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat">
+                    <span class="stat-value" id="stepSize">1</span>
+                    <span class="stat-label">Step Size</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Controls -->
+        <div class="controls">
+            <button id="decreaseBtn" class="btn btn-decrease">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                    <line x1="5" y1="12" x2="19" y2="12"/>
+                </svg>
+                <span>Decrease</span>
+            </button>
+            
+            <button id="resetBtn" class="btn btn-reset">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                    <polyline points="1 4 1 10 7 10"/>
+                    <path d="M3.51 15a9 9 0 1 0 2.13-9.36L1 10"/>
+                </svg>
+                <span>Reset</span>
+            </button>
+            
+            <button id="increaseBtn" class="btn btn-increase">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                    <line x1="12" y1="5" x2="12" y2="19"/>
+                    <line x1="5" y1="12" x2="19" y2="12"/>
+                </svg>
+                <span>Increase</span>
+            </button>
+        </div>
+
+        <!-- Quick Actions -->
+        <div class="quick-actions">
+            <button class="action-chip" data-value="-5">-5</button>
+            <button class="action-chip" data-value="-1">-1</button>
+            <button class="action-chip" data-value="+1">+1</button>
+            <button class="action-chip" data-value="+5">+5</button>
+            <button class="action-chip" data-value="+10">+10</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
