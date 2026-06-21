@@ -1,4 +1,3 @@
-```markdown
 # Simple Counter App
 
 A modern, interactive counter application built with HTML, CSS, and JavaScript. Features a sleek dark mode design with glassmorphism effects and animated background.
@@ -25,37 +24,3 @@ A modern, interactive counter application built with HTML, CSS, and JavaScript. 
 - **JavaScript** - DOM manipulation, event handling
 
 ## 📂 Files
-
-```
-simple-counter-app/
-├── index.html    # Main structure
-├── style.css     # Styling and animations
-└── script.js     # Counter logic
-```
-
-## 🚀 How to Run
-
-1. Open `index.html` in any browser
-2. Click buttons to use the counter
-3. No installation required
-
-**Or use a local server:**
-```bash
-python3 -m http.server 8000
-# Visit http://localhost:8000
-```
-
-## 🎮 How to Use
-
-| Action | Button/Key |
-|--------|-----------|
-| Increase | Click **+** or press **Arrow Up** |
-| Decrease | Click **-** or press **Arrow Down** |
-| Reset | Click **Reset** or press **R** |
-| Quick Jump | Click chip buttons (-5, +10, etc.) |
-
-## 👨‍💻 Fellow Info
-
-- **Fellow ID**: FE/24/3064259443
-- **Course**: Software Development
-- **Project**: Simple Counter App
